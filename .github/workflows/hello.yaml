@@ -1,0 +1,15 @@
+#workflow
+name: Hello
+# on tells when to rujn the workflow 
+on: 
+   workflow_dispatch: 
+#job tells wat to run once the condition is met, there can be one or more jobs 
+#jobs is an object and need intendations
+jobs:
+  say-hello:
+    #creates an ephermal container and runs 
+    runs-on: ubuntu-latest
+    steps:
+      - name: say helloto everyone
+        run: echo "Hello Friends"
+       
